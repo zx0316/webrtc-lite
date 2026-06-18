@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">WebRTC Lite</string>
+
+    <!-- 按钮文本 -->
+    <string name="create_button">创建连接</string>
+    <string name="offer_button">创建 Offer</string>
+    <string name="hangup_button">挂断</string>
+    <string name="destroy_button">销毁</string>
+
+    <!-- 状态信息 -->
+    <string name="status_ready">就绪 - 请创建 PeerConnection</string>
+    <string name="status_created">PeerConnection 已创建 (ID: %1$d)</string>
+    <string name="status_error_create">错误: 创建 PeerConnection 失败</string>
+    <string name="status_creating_offer">正在创建 Offer…</string>
+    <string name="status_offer_created">Offer 已创建\nType: %1$s\nSDP:\n%2$s</string>
+    <string name="status_offer_error">错误: 创建 Offer 失败 - %1$s</string>
+    <string name="status_hangup">已挂断连接</string>
+    <string name="status_destroyed">PeerConnection 已销毁</string>
+    <string name="version_info">webrtc-lite v1.0.0 | 基于 WebRTC androidnativeapi 示例</string>
+</resources>
